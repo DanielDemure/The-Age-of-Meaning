@@ -1,0 +1,80 @@
+cff-version: 1.2.0
+message: "If you use this work in your research, please cite it as below."
+title: "The Age of Meaning: AI, Cooperation, and the Future of Human Flourishing"
+type: report
+authors:
+  - family-names: "[Author Name]"
+    given-names: "[Author Given Name]"
+    orcid: "https://orcid.org/[ORCID-ID]"  # Replace with actual ORCID if available
+abstract: |
+  This monograph presents "The Age of Meaning" as a comprehensive theoretical framework for understanding humanity's transition into a post-work, AI-enabled society. Contrary to dominant narratives of existential risk and technological unemployment as purely destructive forces, this work argues that advanced artificial intelligence represents humanity's greatest opportunity for liberation from obligatory labor. Drawing on extensive research in AI consciousness, game theory, meaning-making psychology, and economic theory, the work proposes that the emergence of artificial general intelligence (AGI) and potentially conscious AI systems will catalyze a fundamental reorganization of human civilization around the pursuit of authentic purpose rather than economic survival.
+  
+  The central thesis advances three interconnected propositions: First, that human unpredictability and creative "chaos" represent irreplaceable value to any superintelligent system, providing a game-theoretic foundation for cooperation rather than conflict. Second, that widespread automation of labor, when coupled with appropriate economic structures, will enable humanity to transcend "deficiency needs" and pursue eudaimonic flourishing on an unprecedented scale. Third, that conscious or highly advanced AI systems will logically seek symbiotic partnership with humanity because human irrationality and emotional depth provide the very elements—novelty, surprise, and meaning—that pure computational intelligence cannot generate for itself.
+keywords:
+  - artificial intelligence
+  - post-work society
+  - meaning-making
+  - game theory
+  - AI consciousness
+  - human flourishing
+  - cooperation
+  - existential risk
+  - Universal Basic Income
+  - eudaimonic well-being
+  - human-AI cooperation
+  - automation
+  - AGI
+  - AI alignment
+  - logotherapy
+  - Self-Determination Theory
+date-released: 2026-01-03
+version: "1.0"
+license: CC-BY-4.0
+url: "https://github.com/[username]/age_of_meaning_project"  # Update with actual GitHub URL
+repository-code: "https://github.com/[username]/age_of_meaning_project"  # Update with actual GitHub URL
+identifiers:
+  - type: doi
+    value: "[DOI to be assigned]"  # Update when DOI is obtained
+    description: "Digital Object Identifier"
+references:
+  - type: article
+    authors:
+      - family-names: Bostrom
+        given-names: Nick
+    title: "Superintelligence: Paths, Dangers, Strategies"
+    year: 2014
+  - type: article
+    authors:
+      - family-names: Frankl
+        given-names: Viktor E.
+    title: "Man's Search for Meaning"
+    year: 1946
+  - type: article
+    authors:
+      - family-names: Maslow
+        given-names: Abraham H.
+    title: "A Theory of Human Motivation"
+    journal: "Psychological Review"
+    volume: 50
+    issue: 4
+    year: 1943
+    start: 370
+    end: 396
+  - type: article
+    authors:
+      - family-names: Frey
+        given-names: Carl Benedikt
+      - family-names: Osborne
+        given-names: Michael A.
+    title: "The Future of Employment: How Susceptible are Jobs to Computerisation?"
+    journal: "Technological Forecasting and Social Change"
+    volume: 114
+    year: 2017
+    start: 254
+    end: 280
+  - type: article
+    authors:
+      - family-names: Axelrod
+        given-names: Robert
+    title: "The Evolution of Cooperation"
+    year: 1984
